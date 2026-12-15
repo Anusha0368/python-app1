@@ -3,6 +3,6 @@
 ciPipeline(
     repo: 'https://github.com/Anusha0368/python-app.git',
     branch: 'main',
-    buildCommand: 'python -m compileall .',
-    testCommand: 'python -m unittest discover'
+    buildCommand: 'python3 -m compileall .',
+    testCommand: 'python3 -m unittest discover'
 )
